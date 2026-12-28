@@ -1,6 +1,6 @@
 # Linux Ops Portfolio
 
-> Linux运维学习作品集 - 20天就业冲刺
+> Linux运维学习作品集
 
 ## 项目简介
 
@@ -8,12 +8,12 @@
 
 ## 学习内容
 
-- [ ] Linux 基础命令
-- [ ] Shell 脚本
-- [ ] Docker 部署
-- [ ] 服务部署
-- [ ] 故障排查
-- [ ] 自动化脚本
+Linux 基础命令
+Shell 脚本
+Docker 部署
+服务部署
+故障排查
+自动化脚本
 
 ## 成果展示
 
@@ -21,5 +21,5 @@
 
 ## 联系我
 
-- GitHub: [你的GitHub]
-- 邮箱: [你的邮箱]
+- GitHub: atouMou
+- 邮箱: 2312180595@qq.com
