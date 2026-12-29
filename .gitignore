@@ -1,0 +1,42 @@
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 日志
+*.log
+logs/
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker/
+
+# 编译产物
+__pycache__/
+*.pyc
+node_modules/
+
+# 备份文件
+*.bak
+*.backup
+
+task-details/
+# 防止密钥泄漏
+*.pem
+*.key
+id_*
+*.pub
+/private*
