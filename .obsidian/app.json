@@ -1,0 +1,8 @@
+{
+  "promptDelete": false,
+  "newFileLocation": "current",
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": true,
+  "attachmentFolderPath": ".//assests",
+  "alwaysUpdateLinks": true
+}

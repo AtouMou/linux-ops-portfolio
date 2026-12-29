@@ -1,0 +1,263 @@
+{
+  "main": {
+    "id": "2ab061151a897ff6",
+    "type": "split",
+    "children": [
+      {
+        "id": "48cdc2704bcd31b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "961a2e575550df97",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "先遣-运维部分/运维全流程.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "运维全流程"
+            }
+          },
+          {
+            "id": "7563606be5345764",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "先遣-运维部分/用户，用户组等内容.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "用户，用户组等内容"
+            }
+          },
+          {
+            "id": "33cceb3fe642b567",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linux 内核凭证模型、POSIX 规范、NSS/PAM 架构以及 VFS 权限校验机制.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "PAM 架构以及 VFS 权限校验机制"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "73a14502b33e9765",
+    "type": "split",
+    "children": [
+      {
+        "id": "65c848dee31e2feb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3eb012ff3c3d0a71",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "416aa29f3a5603ea",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "601db4c0ac6ea532",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "8589e837554cb1aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "daa3d8949d93eecd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0df7c34a31724e5e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "先遣-运维部分/运维全流程.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "78ecb6afd4bd276c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "先遣-运维部分/运维全流程.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "44f71414495c4f52",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "5c8317b39f09332a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "2aa45237afa5c0d3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "先遣-运维部分/运维全流程.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "961a2e575550df97",
+  "lastOpenFiles": [
+    "先遣-运维部分/用户，用户组等内容.md",
+    "先遣-运维部分/运维全流程.md",
+    "先遣-运维部分/Git相关.md",
+    "先遣-运维部分/基础命令部分.md",
+    "先遣-运维部分/操作系统中进程管理、虚拟内存、VFS.md",
+    "先遣-运维部分/assests/Pasted image 20261229103331.png",
+    "先遣-运维部分/assests/Pasted image 20261229103543.png",
+    "先遣-运维部分/assests/Pasted image 20261229105158.png",
+    "先遣-运维部分/assests/Pasted image 20261229144515.png",
+    "先遣-运维部分/assests/Pasted image 20261229200537.png",
+    "先遣-运维部分/assests/Pasted image 20261229201801.png",
+    "先遣-运维部分/assests/Pasted image 20261229202325.png",
+    "Linux 内核凭证模型、POSIX 规范、NSS/PAM 架构以及 VFS 权限校验机制.md",
+    "Linux 内核凭证模型、POSIX 规范、NSS",
+    "etc/passwd运维价值.md",
+    "etc",
+    "先遣-运维部分/ps aux所得系统数据素材及处理常用方法.md",
+    "先遣-运维部分/shell.md",
+    "先遣-运维部分/linux内存部分.md",
+    "先遣-运维部分/未命名.canvas",
+    "先遣-运维部分/NAT相关内容.md",
+    "先遣-运维部分/socket相关内容.md",
+    "先遣-运维部分/assests/Pasted image 20261229105742.png",
+    "先遣-运维部分/assests",
+    "网络安全的精深部分.canvas",
+    "网络安全的运维部分.canvas",
+    "ssh现所理解地基.md",
+    "ssh基础.canvas",
+    "file:D:/princess/ssh学习基.canvas",
+    "先遣-运维部分",
+    "欢迎.md"
+  ]
+}

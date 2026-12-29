@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"4007e767f72e1f43","x":315,"y":-204,"width":400,"height":400,"type":"file","file":"网络安全的精深部分.canvas"},
+		{"id":"9dfa759d32638539","x":-200,"y":-200,"width":400,"height":400,"type":"file","file":"网络安全的运维部分.canvas"}
+	],
+	"edges":[
+		{"id":"eeeec83dac3facaa","fromNode":"9dfa759d32638539","fromSide":"right","toNode":"4007e767f72e1f43","toSide":"left"}
+	]
+}
